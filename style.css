@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    background-color: rgb(205, 205, 202);
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #f5f5f5;
+    box-shadow: 5px 5px 19px 5px rgba(193, 193, 193, 0.403);
+    width: 1000px;
+    height: 700px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 40px;
+}
+
+.left-div {
+    background-color: rgb(113, 113, 243);
+    border-radius: 40px;
+    width: 50%;
+    height: 700px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 10px;
+}
+
+.left-div h2 {
+    font-size: 40px;
+}
+
+.left-div p {
+    padding-left: 80px;
+    padding-right: 80px;
+    font-size: 22px;
+    word-spacing: 5px;
+    text-align: center;
+    opacity: 0.5;
+}
+
+.score {
+    background-color: rgb(97, 97, 246);
+    padding: 60px 100px 60px 100px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 5px;
+    mask-image: linear-gradient(to bottom, rgb(97, 97, 246), rgba(5, 105, 227, 0));
+}
+
+.score h1 {
+    font-size: 90px;
+}
+
+.score h2 {
+    font-size: 22px;
+}
+
+.right-div{
+    width: 50%;
+    height: 700px;
+    background: none;
+}
+
+.main-div{
+    margin: 20px 50px;
+    height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main-div button{
+    background-color: #2a2e3b;
+    color: white;
+    border-radius: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.main-div button:hover{
+    background-color: #fff;
+    color: rgb(240, 94, 41);
+}
+
+.reactions{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 15px 0 15px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.reactions p{
+    font-size: 22px;
+}
+
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon img{
+    width: 25px;
+    height: 25px;
+
+}
+
+.nums{
+    display: flex;
+    gap: 10px;
+}
